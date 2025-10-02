@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract background for hero section",
+      "imageUrl": "https://images.unsplash.com/photo-1486551937199-baf066858de7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMHRleHR1cmV8ZW58MHx8fHwxNzU5MzM3NDMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract texture"
+    },
+    {
+      "id": "product-1",
+      "description": "Handcrafted leather handbag",
+      "imageUrl": "https://images.unsplash.com/photo-1598099947145-e85739e7ca28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsZWF0aGVyJTIwaGFuZGJhZ3xlbnwwfHx8fDE3NTkzOTE3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather handbag"
+    },
+    {
+      "id": "product-2",
+      "description": "Elegant silver necklace",
+      "imageUrl": "https://images.unsplash.com/photo-1601544737793-0d21af535968?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaWx2ZXIlMjBuZWNrbGFjZXxlbnwwfHx8fDE3NTk0MjcyOTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silver necklace"
+    },
+    {
+      "id": "product-3",
+      "description": "Organic face cream",
+      "imageUrl": "https://images.unsplash.com/photo-1563990744738-6459cc1b7b0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3NtZXRpYyUyMGNyZWFtfGVufDB8fHx8MTc1OTQ0MTI2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cosmetic cream"
+    },
+    {
+      "id": "product-4",
+      "description": "Bohemian style dress",
+      "imageUrl": "https://images.unsplash.com/photo-1542295669297-4d352b042bca?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdW1tZXIlMjBkcmVzc3xlbnwwfHx8fDE3NTkzOTA4NTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer dress"
+    },
+    {
+      "id": "product-5",
+      "description": "Scented soy candle",
+      "imageUrl": "https://images.unsplash.com/photo-1603905179139-db12ab535ca9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2VudGVkJTIwY2FuZGxlfGVufDB8fHx8MTc1OTQxOTc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scented candle"
+    },
+    {
+      "id": "product-6",
+      "description": "Artisanal bread loaf",
+      "imageUrl": "https://images.unsplash.com/photo-1598254645158-fa34acfe0863?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcnRpc2FuYWwlMjBicmVhZHxlbnwwfHx8fDE3NTk0NDEyNjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "artisanal bread"
+    },
+    {
+      "id": "product-7",
+      "description": "Hand-painted ceramic mug",
+      "imageUrl": "https://images.unsplash.com/photo-1616241673347-67fb5dfa3167?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjZXJhbWljJTIwbXVnfGVufDB8fHx8MTc1OTM3OTEwOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic mug"
+    },
+    {
+      "id": "product-8",
+      "description": "Stylish sunglasses",
+      "imageUrl": "https://images.unsplash.com/photo-1718967807877-f2e04ffc7343?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdW5nbGFzc2VzJTIwZmFzaGlvbnxlbnwwfHx8fDE3NTkzNTA4NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sunglasses fashion"
+    },
+    {
+      "id": "product-9",
+      "description": "Gourmet chocolate box",
+      "imageUrl": "https://images.unsplash.com/photo-1526081715791-7c538f86060e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaG9jb2xhdGUlMjBib3h8ZW58MHx8fHwxNzU5MzY0MTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate box"
+    },
+    {
+      "id": "product-10",
+      "description": "Plush velvet cushion",
+      "imageUrl": "https://images.unsplash.com/photo-1660491632751-3941540e383e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2ZWx2ZXQlMjBjdXNoaW9ufGVufDB8fHx8MTc1OTQ0MTI2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "velvet cushion"
+    },
+    {
+      "id": "avatar-admin",
+      "description": "Admin user avatar",
+      "imageUrl": "https://images.unsplash.com/photo-1592621385612-4d7129426394?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b21hbiUyMHBvcnRyYWl0fGVufDB8fHx8MTc1OTM5NjU1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "avatar-seller-1",
+      "description": "Seller user avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1598625873873-52f9aefd7d9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU5MzYxNDEzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "avatar-seller-2",
+      "description": "Seller user avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHByb2Zlc3Npb25hbHxlbnwwfHx8fDE3NTkzODM0MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman professional"
+    },
+    {
+      "id": "avatar-customer-1",
+      "description": "Customer user avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1577056922520-e74b8fa38006?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b21hbiUyMHNob3BwaW5nfGVufDB8fHx8MTc1OTQyMTE2MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman shopping"
+    },
+    {
+      "id": "avatar-customer-2",
+      "description": "Customer user avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1487164697898-db7bfc2b7bf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXBweSUyMHdvbWFufGVufDB8fHx8MTc1OTM5MDUxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy woman"
+    }
+  ]
 }
